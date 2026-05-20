@@ -1,0 +1,36 @@
+{
+  "name": "hermes-memory",
+  "version": "1.0.0",
+  "description": "🧠 Conversation Memory for LLM Agents — Context, Profiles, Summarization, and Semantic Search",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "hermes-memory": "cli/index.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test src/*.test.js",
+    "cli": "node cli/index.js"
+  },
+  "keywords": [
+    "llm",
+    "memory",
+    "conversation",
+    "context",
+    "chatbot",
+    "ai-agent",
+    "multi-turn",
+    "summarization",
+    "user-profile",
+    "semantic-search"
+  ],
+  "author": "Hijrah Assalam",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
